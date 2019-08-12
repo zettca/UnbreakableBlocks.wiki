@@ -1,6 +1,6 @@
-UnbreakableBlocks registers a single command `unbreakable` that allows for all live configuration
+UnbreakableBlocks registers a single command `/unbreakable` that allows for all live configuration
 
-If `unbreakable` is too long for your liking, you can use the alias `ublocks` or `ub`
+If `/unbreakable` is too long for your liking, you can use the aliases `/ublocks` or `/ub`
 
 ***
 
