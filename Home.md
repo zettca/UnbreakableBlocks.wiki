@@ -2,6 +2,6 @@ Welcome to the UnbreakableBlocks wiki!
 
 
 Index:
-* Configuration
-* Commands
-* Permissions
+* [[Configuration|Configuration]]
+* [[Commands|Commands]]
+* [[Permissions|Permissions]]
